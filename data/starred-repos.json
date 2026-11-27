@@ -1,5 +1,31 @@
 [
   {
+    "full_name": "Haxxnet/Compose-Examples",
+    "html_url": "https://github.com/Haxxnet/Compose-Examples",
+    "starred_at": "2026-11-27T16:24:33Z",
+    "description": "Various Docker Compose examples of selfhosted FOSS and proprietary projects.",
+    "language": null,
+    "topics": [
+      "automation",
+      "awesome",
+      "awesome-docker",
+      "compose",
+      "compose-files",
+      "container",
+      "containerization",
+      "devops",
+      "docker",
+      "docker-compose",
+      "docker-networking",
+      "docker-swarm",
+      "infrastructure-as-code",
+      "microservices",
+      "selfhosted",
+      "selfhosting",
+      "stack"
+    ]
+  },
+  {
     "full_name": "ramarivera/coding-buddy",
     "html_url": "https://github.com/ramarivera/coding-buddy",
     "starred_at": "2026-10-26T03:11:55Z",
@@ -505,7 +531,7 @@
     "full_name": "googleworkspace/cli",
     "html_url": "https://github.com/googleworkspace/cli",
     "starred_at": "2026-03-13T15:06:24Z",
-    "description": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.",
+    "description": " Community CLI for Google Workspace APIs.",
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -2045,7 +2071,7 @@
     "html_url": "https://github.com/johnste/finicky",
     "starred_at": "2022-09-14T18:32:17Z",
     "description": "A macOS app for customizing which browser to start",
-    "language": "Go",
+    "language": "TypeScript",
     "topics": [
       "browser",
       "go",
