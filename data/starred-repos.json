@@ -1,5 +1,20 @@
 [
   {
+    "full_name": "obsidianmd/pele",
+    "html_url": "https://github.com/obsidianmd/pele",
+    "starred_at": "2026-12-25T17:25:39Z",
+    "description": "Renders Mermaid diagrams faster than you'd run from a volcano! 🌋 ",
+    "language": "TypeScript",
+    "topics": [
+      "charts",
+      "diagramming",
+      "diagrams",
+      "mermaid",
+      "mermaid-diagrams",
+      "mermaidjs"
+    ]
+  },
+  {
     "full_name": "Haxxnet/Compose-Examples",
     "html_url": "https://github.com/Haxxnet/Compose-Examples",
     "starred_at": "2026-11-27T16:24:33Z",
@@ -83,7 +98,7 @@
     "full_name": "morluto/rea",
     "html_url": "https://github.com/morluto/rea",
     "starred_at": "2026-10-12T15:10:10Z",
-    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -223,7 +238,7 @@
     "full_name": "virgiliojr94/book-to-skill",
     "html_url": "https://github.com/virgiliojr94/book-to-skill",
     "starred_at": "2026-09-01T19:16:53Z",
-    "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
+    "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
     "language": "Python",
     "topics": [
       "agent-skills",
@@ -432,7 +447,7 @@
     "html_url": "https://github.com/tracefinity/tracefinity",
     "starred_at": "2026-05-22T17:31:54Z",
     "description": "Generate custom gridfinity bins with AI, from photos of your tools",
-    "language": "Python",
+    "language": "TypeScript",
     "topics": []
   },
   {
@@ -791,18 +806,18 @@
     "full_name": "fathulfahmy/aio-usb-drive",
     "html_url": "https://github.com/fathulfahmy/aio-usb-drive",
     "starred_at": "2025-10-08T15:42:52Z",
-    "description": "Curated collection of useful to have programs on a multiboot USB drive",
+    "description": "Curated collection of diagnostic, rescue, and installer tools for building an all-in-one multiboot USB drive.",
     "language": null,
     "topics": [
-      "all-in-one-tool",
-      "all-in-one-toolkit",
-      "iso",
+      "bootable-usb",
+      "debian",
       "multiboot",
-      "multiboot-usb",
-      "multibootusb",
-      "usb",
-      "usb-drive",
-      "ventoy"
+      "netbootxyz",
+      "rescue-tools",
+      "rescuezilla",
+      "systemrescue",
+      "toolkit",
+      "usb-drive"
     ]
   },
   {
@@ -859,7 +874,7 @@
     "full_name": "unslothai/unsloth",
     "html_url": "https://github.com/unslothai/unsloth",
     "starred_at": "2025-09-26T13:07:26Z",
-    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "language": "Python",
     "topics": [
       "agent",
@@ -1217,7 +1232,7 @@
     "full_name": "fosrl/pangolin",
     "html_url": "https://github.com/fosrl/pangolin",
     "starred_at": "2025-02-19T16:31:43Z",
-    "description": "Modern networking and security platform providing secure access and connectivity to apps, infrastructure, and AI workloads. Connect and protect your users.",
+    "description": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
     "language": "TypeScript",
     "topics": [
       "ai-gateway",
@@ -1584,13 +1599,13 @@
     "description": "sq data wrangler",
     "language": "Go",
     "topics": [
-      "azure-sql-edge",
       "csv",
       "data-wrangler",
       "database",
       "excel",
       "go",
       "golang",
+      "jq",
       "json",
       "jsona",
       "jsonl",
@@ -2223,7 +2238,7 @@
     "full_name": "pls-rs/pls",
     "html_url": "https://github.com/pls-rs/pls",
     "starred_at": "2022-08-03T14:56:18Z",
-    "description": "pls is a prettier and powerful ls(1) for the pros.",
+    "description": "pls is a prettier and powerful ls(1) for the pros, designed to spark joy.",
     "language": "Rust",
     "topics": [
       "cli",
@@ -2499,7 +2514,7 @@
     "html_url": "https://github.com/qarmin/czkawka",
     "starred_at": "2021-05-11T03:51:38Z",
     "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
-    "language": "Fluent",
+    "language": "Rust",
     "topics": [
       "cleaner",
       "duplicates",
